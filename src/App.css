@@ -1,0 +1,41 @@
+/* Light Theme */
+.light {
+  background-color: #ffffff;
+  color: #000000;
+  height: 100vh;
+  text-align: center;
+  padding-top: 50px;
+  transition: all 0.3s ease;
+}
+
+/* Dark Theme */
+.dark {
+  background-color: #1e1e1e;
+  color: #ffffff;
+  height: 100vh;
+  text-align: center;
+  padding-top: 50px;
+  transition: all 0.3s ease;
+}
+
+/* Heading style */
+h1 {
+  margin-bottom: 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Button style */
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #007bff;
+  color: white;
+}
+
+/* Button hover effect */
+button:hover {
+  background-color: #0056b3;
+}
